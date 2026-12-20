@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		090F3F9A1263F71C2BF0C23D /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F8C84B8AFB3F896917E8C96 /* RootTabView.swift */; };
+		0A872030FFBCCC07B109BD9F /* InventoryStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFF3ACD1B721506A28F2A185 /* InventoryStatus.swift */; };
+		10AABCD4CDEA606AFA0FBD58 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C995DBD6395FF2F19B5ABEE /* HistoryView.swift */; };
+		147F5CF1D35A897F28480791 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F1E46A189641867233EDCC /* Theme.swift */; };
+		1CA60CF8DBE6A345AA8D1C7C /* SupabaseRequestBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9055A831ADC0177E18B813E3 /* SupabaseRequestBuilderTests.swift */; };
+		25175635E9D18ED8BE461DBC /* SupabaseRequestBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF56F2B34C84909284C65FAD /* SupabaseRequestBuilder.swift */; };
+		2685AE2C8C789EAC9C13F39C /* InventoryStatusTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DB60A2C6C070E474B86ECD /* InventoryStatusTests.swift */; };
+		27E6801C56BDE46FA5C0E44A /* Clinic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A14588C053A334D175D048 /* Clinic.swift */; };
+		38C42C11D248C0B27C85137D /* InventoryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF4DCADB1F7E9DB49E7719A /* InventoryItem.swift */; };
+		4317FFB96D238938E58009C6 /* ImageProcessing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C458E5BDFB2E0EF60C42A3C /* ImageProcessing.swift */; };
+		46A1CBBBAA334738EC3DA1FD /* QuickTransactionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 354EF60C3A1D53A5F2A95341 /* QuickTransactionSheet.swift */; };
+		495C176FD7224818D35D9F50 /* InventoryTransaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3375F2781F75E0162BC3A05 /* InventoryTransaction.swift */; };
+		52B3264BC7831A4550438F57 /* InventoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5945513C3014094C5FA96CB /* InventoryListView.swift */; };
+		53D10FB22D06BEB335A099C1 /* ModelCodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05B937FBD27FF50572B5A23 /* ModelCodingTests.swift */; };
+		560000CF73CC53FFC74417B2 /* InventoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCF6C62DFEE4D80BBFB5DB90 /* InventoryStore.swift */; };
+		581BAC0A1F0F1336D61E3574 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7F97832E9AA5CD07CA75916 /* ItemDetailView.swift */; };
+		65D8157700E088D038C260BB /* ClinicInventoryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFACA98641F881A558EDD5E8 /* ClinicInventoryApp.swift */; };
+		679D42503C8CC5E85E942652 /* SupabaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C393C38D6CBF10C9DF9CA98F /* SupabaseClient.swift */; };
+		70C8CE1095F974AC688CC621 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A7C7DF6FCE2EFFC44D22C60 /* Assets.xcassets */; };
+		807F2A6FA121E621F9AD6F07 /* ItemDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9D1D3FEB1365821BA942AE /* ItemDraft.swift */; };
+		832B4987AE82AE8017F5B7F8 /* ScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D28234996AF616E257A1DD /* ScanView.swift */; };
+		8C3ACFB1D9E8524FD175E5C3 /* PhotoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5259AD4C6C86727B509977 /* PhotoViews.swift */; };
+		96629124F81E2C726AEB1245 /* ItemEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B676025CFD17577D20ACC9C4 /* ItemEditorView.swift */; };
+		B53373F4CCEEA41753C20124 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 346BB11F8D7D05CA8FA9A7F2 /* AppConfig.swift */; };
+		C07E7BA1E1F845D5ECF410A6 /* BarcodeScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D1CE7B8BE81A4F809C6BA6C /* BarcodeScannerService.swift */; };
+		F04A40D2B54CE116C956397A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59AB34C5E6CC675AEFD77C22 /* SettingsView.swift */; };
+		F27289C29E9E577F0762767F /* DateCoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E74A7C18ED1FD55B003C9B1 /* DateCoding.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03E8072935E874C29064A38D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 67ECFAD7CE91E0849B204A91 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E7B2AD57711AF2FE97EF05AE;
+			remoteInfo = ClinicInventory;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0E74A7C18ED1FD55B003C9B1 /* DateCoding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateCoding.swift; sourceTree = "<group>"; };
+		2D1CE7B8BE81A4F809C6BA6C /* BarcodeScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerService.swift; sourceTree = "<group>"; };
+		33025D81CACC926C1DD77BE1 /* ClinicInventory.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ClinicInventory.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		346BB11F8D7D05CA8FA9A7F2 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		354EF60C3A1D53A5F2A95341 /* QuickTransactionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickTransactionSheet.swift; sourceTree = "<group>"; };
+		3BF4DCADB1F7E9DB49E7719A /* InventoryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryItem.swift; sourceTree = "<group>"; };
+		51A14588C053A334D175D048 /* Clinic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clinic.swift; sourceTree = "<group>"; };
+		58A8D9FBA325FD978DBF0F6B /* ClinicInventoryTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ClinicInventoryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		59AB34C5E6CC675AEFD77C22 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5C995DBD6395FF2F19B5ABEE /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		78D28234996AF616E257A1DD /* ScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+		7C458E5BDFB2E0EF60C42A3C /* ImageProcessing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageProcessing.swift; sourceTree = "<group>"; };
+		7F8C84B8AFB3F896917E8C96 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		8A7C7DF6FCE2EFFC44D22C60 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9055A831ADC0177E18B813E3 /* SupabaseRequestBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseRequestBuilderTests.swift; sourceTree = "<group>"; };
+		9C9D1D3FEB1365821BA942AE /* ItemDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDraft.swift; sourceTree = "<group>"; };
+		A3375F2781F75E0162BC3A05 /* InventoryTransaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryTransaction.swift; sourceTree = "<group>"; };
+		AB5259AD4C6C86727B509977 /* PhotoViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoViews.swift; sourceTree = "<group>"; };
+		AF56F2B34C84909284C65FAD /* SupabaseRequestBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseRequestBuilder.swift; sourceTree = "<group>"; };
+		AFF3ACD1B721506A28F2A185 /* InventoryStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryStatus.swift; sourceTree = "<group>"; };
+		B5945513C3014094C5FA96CB /* InventoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryListView.swift; sourceTree = "<group>"; };
+		B676025CFD17577D20ACC9C4 /* ItemEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemEditorView.swift; sourceTree = "<group>"; };
+		BCF6C62DFEE4D80BBFB5DB90 /* InventoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryStore.swift; sourceTree = "<group>"; };
+		BFACA98641F881A558EDD5E8 /* ClinicInventoryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClinicInventoryApp.swift; sourceTree = "<group>"; };
+		C393C38D6CBF10C9DF9CA98F /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseClient.swift; sourceTree = "<group>"; };
+		C4F1E46A189641867233EDCC /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C7F97832E9AA5CD07CA75916 /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		E05B937FBD27FF50572B5A23 /* ModelCodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelCodingTests.swift; sourceTree = "<group>"; };
+		E9DB60A2C6C070E474B86ECD /* InventoryStatusTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryStatusTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		01261142F7BB03405954FDDD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2D1CE7B8BE81A4F809C6BA6C /* BarcodeScannerService.swift */,
+				C393C38D6CBF10C9DF9CA98F /* SupabaseClient.swift */,
+				AF56F2B34C84909284C65FAD /* SupabaseRequestBuilder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2C7F63AE00B9937BBD8CE4F2 /* ClinicInventoryTests */ = {
+			isa = PBXGroup;
+			children = (
+				E9DB60A2C6C070E474B86ECD /* InventoryStatusTests.swift */,
+				E05B937FBD27FF50572B5A23 /* ModelCodingTests.swift */,
+				9055A831ADC0177E18B813E3 /* SupabaseRequestBuilderTests.swift */,
+			);
+			path = ClinicInventoryTests;
+			sourceTree = "<group>";
+		};
+		43B9F44ED87A04A064D6288E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5C995DBD6395FF2F19B5ABEE /* HistoryView.swift */,
+				B5945513C3014094C5FA96CB /* InventoryListView.swift */,
+				C7F97832E9AA5CD07CA75916 /* ItemDetailView.swift */,
+				B676025CFD17577D20ACC9C4 /* ItemEditorView.swift */,
+				AB5259AD4C6C86727B509977 /* PhotoViews.swift */,
+				354EF60C3A1D53A5F2A95341 /* QuickTransactionSheet.swift */,
+				7F8C84B8AFB3F896917E8C96 /* RootTabView.swift */,
+				78D28234996AF616E257A1DD /* ScanView.swift */,
+				59AB34C5E6CC675AEFD77C22 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		521F8711F18FB30DF20131A7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				51A14588C053A334D175D048 /* Clinic.swift */,
+				3BF4DCADB1F7E9DB49E7719A /* InventoryItem.swift */,
+				A3375F2781F75E0162BC3A05 /* InventoryTransaction.swift */,
+				9C9D1D3FEB1365821BA942AE /* ItemDraft.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6389167640E3290412071342 = {
+			isa = PBXGroup;
+			children = (
+				6DAB2D2BF4D63DEC96FD1C66 /* ClinicInventory */,
+				2C7F63AE00B9937BBD8CE4F2 /* ClinicInventoryTests */,
+				98998E45268E4840B6D59004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DAB2D2BF4D63DEC96FD1C66 /* ClinicInventory */ = {
+			isa = PBXGroup;
+			children = (
+				8A7C7DF6FCE2EFFC44D22C60 /* Assets.xcassets */,
+				BFACA98641F881A558EDD5E8 /* ClinicInventoryApp.swift */,
+				521F8711F18FB30DF20131A7 /* Models */,
+				01261142F7BB03405954FDDD /* Services */,
+				DF23EA61D253BA869234A80B /* Support */,
+				FB0F7FB1F4359BE53DD6117F /* ViewModels */,
+				43B9F44ED87A04A064D6288E /* Views */,
+			);
+			path = ClinicInventory;
+			sourceTree = "<group>";
+		};
+		98998E45268E4840B6D59004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33025D81CACC926C1DD77BE1 /* ClinicInventory.app */,
+				58A8D9FBA325FD978DBF0F6B /* ClinicInventoryTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DF23EA61D253BA869234A80B /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				346BB11F8D7D05CA8FA9A7F2 /* AppConfig.swift */,
+				0E74A7C18ED1FD55B003C9B1 /* DateCoding.swift */,
+				7C458E5BDFB2E0EF60C42A3C /* ImageProcessing.swift */,
+				AFF3ACD1B721506A28F2A185 /* InventoryStatus.swift */,
+				C4F1E46A189641867233EDCC /* Theme.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		FB0F7FB1F4359BE53DD6117F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BCF6C62DFEE4D80BBFB5DB90 /* InventoryStore.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2C1BA51CF94762E534C224E0 /* ClinicInventoryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53932292F752C1F324A5F3AF /* Build configuration list for PBXNativeTarget "ClinicInventoryTests" */;
+			buildPhases = (
+				1E634C593B9681A6833926B9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A4C6F753EAE3441691154650 /* PBXTargetDependency */,
+			);
+			name = ClinicInventoryTests;
+			packageProductDependencies = (
+			);
+			productName = ClinicInventoryTests;
+			productReference = 58A8D9FBA325FD978DBF0F6B /* ClinicInventoryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E7B2AD57711AF2FE97EF05AE /* ClinicInventory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 50AF775AF6BE3B7213D9E9C9 /* Build configuration list for PBXNativeTarget "ClinicInventory" */;
+			buildPhases = (
+				2DC8432E7ABAF42157441D1F /* Sources */,
+				AFA19B9242C873B54B6AF641 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClinicInventory;
+			packageProductDependencies = (
+			);
+			productName = ClinicInventory;
+			productReference = 33025D81CACC926C1DD77BE1 /* ClinicInventory.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		67ECFAD7CE91E0849B204A91 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E7B2AD57711AF2FE97EF05AE = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 16312BCB3F8CD15C4E7B2FD4 /* Build configuration list for PBXProject "ClinicInventory" */;
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hant",
+			);
+			mainGroup = 6389167640E3290412071342;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 98998E45268E4840B6D59004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E7B2AD57711AF2FE97EF05AE /* ClinicInventory */,
+				2C1BA51CF94762E534C224E0 /* ClinicInventoryTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AFA19B9242C873B54B6AF641 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70C8CE1095F974AC688CC621 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1E634C593B9681A6833926B9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2685AE2C8C789EAC9C13F39C /* InventoryStatusTests.swift in Sources */,
+				53D10FB22D06BEB335A099C1 /* ModelCodingTests.swift in Sources */,
+				1CA60CF8DBE6A345AA8D1C7C /* SupabaseRequestBuilderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2DC8432E7ABAF42157441D1F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B53373F4CCEEA41753C20124 /* AppConfig.swift in Sources */,
+				C07E7BA1E1F845D5ECF410A6 /* BarcodeScannerService.swift in Sources */,
+				27E6801C56BDE46FA5C0E44A /* Clinic.swift in Sources */,
+				65D8157700E088D038C260BB /* ClinicInventoryApp.swift in Sources */,
+				F27289C29E9E577F0762767F /* DateCoding.swift in Sources */,
+				10AABCD4CDEA606AFA0FBD58 /* HistoryView.swift in Sources */,
+				4317FFB96D238938E58009C6 /* ImageProcessing.swift in Sources */,
+				38C42C11D248C0B27C85137D /* InventoryItem.swift in Sources */,
+				52B3264BC7831A4550438F57 /* InventoryListView.swift in Sources */,
+				0A872030FFBCCC07B109BD9F /* InventoryStatus.swift in Sources */,
+				560000CF73CC53FFC74417B2 /* InventoryStore.swift in Sources */,
+				495C176FD7224818D35D9F50 /* InventoryTransaction.swift in Sources */,
+				581BAC0A1F0F1336D61E3574 /* ItemDetailView.swift in Sources */,
+				807F2A6FA121E621F9AD6F07 /* ItemDraft.swift in Sources */,
+				96629124F81E2C726AEB1245 /* ItemEditorView.swift in Sources */,
+				8C3ACFB1D9E8524FD175E5C3 /* PhotoViews.swift in Sources */,
+				46A1CBBBAA334738EC3DA1FD /* QuickTransactionSheet.swift in Sources */,
+				090F3F9A1263F71C2BF0C23D /* RootTabView.swift in Sources */,
+				832B4987AE82AE8017F5B7F8 /* ScanView.swift in Sources */,
+				F04A40D2B54CE116C956397A /* SettingsView.swift in Sources */,
+				679D42503C8CC5E85E942652 /* SupabaseClient.swift in Sources */,
+				25175635E9D18ED8BE461DBC /* SupabaseRequestBuilder.swift in Sources */,
+				147F5CF1D35A897F28480791 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A4C6F753EAE3441691154650 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E7B2AD57711AF2FE97EF05AE /* ClinicInventory */;
+			targetProxy = 03E8072935E874C29064A38D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		21317F5DCB9FA4B8CC96A63A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClinicInventory/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tw.clinic.ClinicInventory;
+				PRODUCT_NAME = ClinicInventory;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		58F96A1C98DB7E81A16A1282 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tw.clinic.ClinicInventoryTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClinicInventory.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClinicInventory";
+			};
+			name = Release;
+		};
+		598C16653DFF978B45756B46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A0C180A2688E0B0E29200E2E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tw.clinic.ClinicInventoryTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClinicInventory.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClinicInventory";
+			};
+			name = Debug;
+		};
+		DB2A2B27546AB7850AF58E07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E49D7B9BE0B2694567483483 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClinicInventory/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tw.clinic.ClinicInventory;
+				PRODUCT_NAME = ClinicInventory;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16312BCB3F8CD15C4E7B2FD4 /* Build configuration list for PBXProject "ClinicInventory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB2A2B27546AB7850AF58E07 /* Debug */,
+				598C16653DFF978B45756B46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		50AF775AF6BE3B7213D9E9C9 /* Build configuration list for PBXNativeTarget "ClinicInventory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E49D7B9BE0B2694567483483 /* Debug */,
+				21317F5DCB9FA4B8CC96A63A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		53932292F752C1F324A5F3AF /* Build configuration list for PBXNativeTarget "ClinicInventoryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0C180A2688E0B0E29200E2E /* Debug */,
+				58F96A1C98DB7E81A16A1282 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 67ECFAD7CE91E0849B204A91 /* Project object */;
+}
